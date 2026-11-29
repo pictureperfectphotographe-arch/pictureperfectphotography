@@ -8,7 +8,7 @@ export interface Service {
   description: string;
   features: string[];
   image: string;
-  category: "wedding" | "pre-wedding" | "maternity" | "baby" | "events" | "films" | "production";
+  category: "wedding" | "pre-wedding" | "maternity" | "baby" | "reception" | "events" | "films" | "production";
 }
 
 export const servicesData: Service[] = [
@@ -89,23 +89,23 @@ export const servicesData: Service[] = [
     category: "baby",
   },
   {
-    id: "events-family",
+    id: "reception",
     number: "05",
-    title: "EVENTS & FAMILY",
-    titleDisplay: "EVENTS &\nFAMILY",
-    slug: "events-family",
-    subtitle: "Birthdays, Anniversaries & Landmark Celebrations",
+    title: "RECEPTION",
+    titleDisplay: "RECEPTION",
+    slug: "reception",
+    subtitle: "Grand Reception Portraits, Couple Entry & Evening Celebrations",
     description:
-      "Comprehensive photographic coverage of birthdays, family reunions, engagements, and cultural milestones with vivid storytelling.",
+      "Refined, editorial coverage of your wedding reception—capturing grand couple portraits, stage elegance, warm family greetings, and high-energy evening celebrations.",
     features: [
-      "Full Ambient Event & Decor Documentation",
-      "Energetic Candid Moments & Guest Interactions",
-      "Formal Stage Portraits & Group Compositions",
-      "Rapid Turnaround Teasers",
-      "Comprehensive Digital Archive",
+      "Editorial Couple Portraits & Stage Styling Shots",
+      "Grand Couple Entry & Spotlight Moments",
+      "Candid Guest Interactions & Family Blessings",
+      "Dance Floor Energy & Evening Toast Coverage",
+      "High-Resolution Color Graded Digital Gallery",
     ],
-    image: "/images/service_events.jpg",
-    category: "events",
+    image: "/images/galleries/reception/cover.jpg",
+    category: "reception",
   },
 ];
 

@@ -1,9 +1,12 @@
 import React from "react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { servicesData } from "@/data/services";
 import { portfolioProjects } from "@/data/projects";
+import { receptionGalleryPhotos } from "@/data/reception";
+import ReceptionGallery from "@/components/gallery/ReceptionGallery";
 import { ArrowUpRight, ArrowLeft, Phone } from "lucide-react";
 
 interface Props {
@@ -16,6 +19,33 @@ export async function generateStaticParams() {
   }));
 }
 
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const service = servicesData.find((s) => s.slug === slug);
+
+  if (!service) {
+    return {
+      title: "Service Not Found | Picture Perfect Photography",
+    };
+  }
+
+  const title = `${service.title} Photography | Picture Perfect Photography`;
+  return {
+    title,
+    description: service.description,
+    openGraph: {
+      title,
+      description: service.description,
+      images: [
+        {
+          url: service.image,
+          alt: `${service.title} by Picture Perfect Photography`,
+        },
+      ],
+    },
+  };
+}
+
 export default async function ServiceDetailPage({ params }: Props) {
   const { slug } = await params;
   const service = servicesData.find((s) => s.slug === slug);
@@ -24,13 +54,15 @@ export default async function ServiceDetailPage({ params }: Props) {
     notFound();
   }
 
+  const isReception = service.category === "reception";
+
   // Related portfolio projects matching category
   const relatedProjects = portfolioProjects.filter((p) => {
     if (service.category === "wedding") return p.category === "WEDDINGS";
     if (service.category === "pre-wedding") return p.category === "PRE-WEDDINGS";
     if (service.category === "maternity") return p.category === "MATERNITY";
     if (service.category === "baby") return p.category === "BABY";
-    return p.category === "EVENTS";
+    return false;
   });
 
   return (
@@ -88,7 +120,11 @@ export default async function ServiceDetailPage({ params }: Props) {
               </div>
             </div>
 
-            <div className="lg:col-span-5 relative aspect-[4/5] bg-neutral-100 overflow-hidden shadow-xs">
+            <div
+              className={`lg:col-span-5 relative ${
+                isReception ? "aspect-[2/3]" : "aspect-[4/5]"
+              } bg-neutral-100 overflow-hidden shadow-xs`}
+            >
               <Image
                 src={service.image}
                 alt={service.title}
@@ -130,8 +166,11 @@ export default async function ServiceDetailPage({ params }: Props) {
         </div>
       </section>
 
+      {/* Reception Photo Gallery */}
+      {isReception && <ReceptionGallery photos={receptionGalleryPhotos} />}
+
       {/* Related Portfolio Work */}
-      {relatedProjects.length > 0 && (
+      {!isReception && relatedProjects.length > 0 && (
         <section className="py-16 md:py-24">
           <div className="max-w-[1600px] mx-auto px-6 md:px-12">
             <div className="flex items-end justify-between mb-10">
