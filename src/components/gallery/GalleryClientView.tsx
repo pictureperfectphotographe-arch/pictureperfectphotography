@@ -233,9 +233,14 @@ export default function GalleryClientView({
                   <div
                     key={photo.id}
                     onClick={() => setLightboxIndex(globalIdx)}
-                    className={`group relative w-full ${getAspectClass(
-                      photo.aspect
-                    )} bg-[#ECE8E1] overflow-hidden cursor-pointer`}
+                    style={
+                      photo.width && photo.height
+                        ? { aspectRatio: `${photo.width} / ${photo.height}` }
+                        : undefined
+                    }
+                    className={`group relative w-full ${
+                      photo.width && photo.height ? "" : getAspectClass(photo.aspect)
+                    } bg-[#ECE8E1] overflow-hidden cursor-pointer`}
                   >
                     <Image
                       src={photo.src}
@@ -257,9 +262,14 @@ export default function GalleryClientView({
                   <div
                     key={photo.id}
                     onClick={() => setLightboxIndex(globalIdx)}
-                    className={`group relative w-full ${getAspectClass(
-                      photo.aspect
-                    )} bg-[#ECE8E1] overflow-hidden cursor-pointer`}
+                    style={
+                      photo.width && photo.height
+                        ? { aspectRatio: `${photo.width} / ${photo.height}` }
+                        : undefined
+                    }
+                    className={`group relative w-full ${
+                      photo.width && photo.height ? "" : getAspectClass(photo.aspect)
+                    } bg-[#ECE8E1] overflow-hidden cursor-pointer`}
                   >
                     <Image
                       src={photo.src}
@@ -353,22 +363,17 @@ export default function GalleryClientView({
                           className="object-cover transition-transform duration-700 group-hover:scale-103"
                         />
                       </div>
-                      <div className="pt-4 flex items-start justify-between">
-                        <div>
-                          <h3
-                            className={
-                              isCoupleStory(rel)
-                                ? "font-cormorant italic font-normal text-[24px] sm:text-[26px] text-[#171717] leading-tight"
-                                : "font-display text-[20px] uppercase text-[#171717] leading-tight"
-                            }
-                          >
-                            {rel.title}
-                          </h3>
-                          <span className="block text-[11px] uppercase tracking-wider text-[#777777] mt-0.5">
-                            {rel.subtitle}
-                          </span>
-                        </div>
-                        <span className="text-[11px] font-semibold uppercase text-[#171717] group-hover:translate-x-0.5 transition-transform flex items-center">
+                      <div className="pt-4 flex items-center justify-between gap-4">
+                        <h3
+                          className={
+                            isCoupleStory(rel)
+                              ? "font-cormorant italic font-normal text-[24px] sm:text-[26px] text-[#171717] leading-tight"
+                              : "font-display text-[20px] uppercase text-[#171717] leading-tight"
+                          }
+                        >
+                          {rel.title}
+                        </h3>
+                        <span className="text-[11px] font-semibold uppercase text-[#171717] group-hover:translate-x-0.5 transition-transform flex items-center shrink-0">
                           <ArrowUpRight className="w-3.5 h-3.5" />
                         </span>
                       </div>

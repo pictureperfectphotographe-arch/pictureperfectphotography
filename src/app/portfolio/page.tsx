@@ -88,29 +88,22 @@ export default function PortfolioPage() {
                     />
                   </div>
 
-                  {/* Couple / Event Details BELOW the photograph */}
-                  <div className="pt-5 flex items-start justify-between gap-4">
-                    <div>
-                      <h2
-                        className={
-                          isCoupleStory(story)
-                            ? "font-cormorant italic font-normal text-[26px] sm:text-[28px] text-[#171717] leading-tight transition-colors duration-200 group-hover:text-[#555555]"
-                            : "font-display text-[22px] sm:text-[24px] uppercase tracking-tight text-[#171717] leading-tight transition-colors duration-200 group-hover:text-[#555555]"
-                        }
-                      >
-                        {story.title}
-                      </h2>
-                      <span className="block text-[11px] uppercase tracking-[0.18em] text-[#777777] font-medium mt-1">
-                        {story.subtitle}
-                      </span>
-                    </div>
+                  {/* Couple / Event Name & CTA BELOW the photograph */}
+                  <div className="pt-4 flex items-center justify-between gap-4">
+                    <h2
+                      className={
+                        isCoupleStory(story)
+                          ? "font-cormorant italic font-normal text-[26px] sm:text-[28px] text-[#171717] leading-tight transition-colors duration-200 group-hover:text-[#555555]"
+                          : "font-display text-[22px] sm:text-[24px] uppercase tracking-tight text-[#171717] leading-tight transition-colors duration-200 group-hover:text-[#555555]"
+                      }
+                    >
+                      {story.title}
+                    </h2>
 
-                    <div className="pt-0.5">
-                      <span className="inline-flex items-center gap-1 text-[11px] font-semibold tracking-[0.16em] uppercase text-[#171717] transition-all duration-200 group-hover:text-[#777777] group-hover:translate-x-0.5 whitespace-nowrap">
-                        <span>VIEW STORY</span>
-                        <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                      </span>
-                    </div>
+                    <span className="inline-flex items-center gap-1 text-[11px] font-semibold tracking-[0.16em] uppercase text-[#171717] transition-all duration-200 group-hover:text-[#777777] group-hover:translate-x-0.5 whitespace-nowrap shrink-0">
+                      <span>VIEW STORY</span>
+                      <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </span>
                   </div>
                 </Link>
               </article>
