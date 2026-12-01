@@ -5,23 +5,23 @@ import React from "react";
 const steps = [
   {
     number: "01",
-    title: "ENQUIRE",
-    description: "Share your event details with us.",
+    title: "CONNECT",
+    description: "Tell us your story, your dreams and the moments you hold dear.",
   },
   {
     number: "02",
-    title: "PLAN",
-    description: "We discuss your vision and create a coverage plan.",
+    title: "CURATE",
+    description: "Together, we envision a celebration that is beautifully yours.",
   },
   {
     number: "03",
-    title: "CAPTURE",
-    description: "Our team documents every important moment.",
+    title: "CREATE",
+    description: "We capture the laughter, the love and everything in between.",
   },
   {
     number: "04",
-    title: "DELIVER",
-    description: "Relive your story through films, photos and albums.",
+    title: "CHERISH",
+    description: "Relive the moments that made your day unforgettable.",
   },
 ];
 
