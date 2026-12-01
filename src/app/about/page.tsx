@@ -34,14 +34,29 @@ export default function AboutPage() {
       <section className="py-16 md:py-24">
         <div className="max-w-[1480px] mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-6 relative aspect-[4/5] bg-neutral-100 overflow-hidden shadow-xs">
-              <Image
-                src="/images/offerings_photographer.jpg"
-                alt="Picture Perfect Photography Camera Production Team"
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
+            <div className="lg:col-span-6">
+              <div className="relative aspect-[4/5] w-full bg-white overflow-hidden shadow-xs">
+                <Image
+                  src="/images/pssss-1.webp"
+                  alt="Founder of Picture Perfect Photography capturing moments behind the lens."
+                  fill
+                  priority
+                  className="object-cover object-center"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                />
+              </div>
+
+              <div className="mt-5">
+                <p className="font-editorial italic text-[24px] md:text-[28px] text-[#171717] leading-tight">
+                  Srujan Patha
+                </p>
+                <p className="text-[11px] font-semibold tracking-[0.2em] text-[#777777] uppercase font-body mt-1">
+                  FOUNDER &amp; LEAD PHOTOGRAPHER
+                </p>
+                <p className="text-[11px] font-medium tracking-[0.2em] text-[#777777] uppercase font-body mt-0.5">
+                  PICTURE PERFECT PHOTOGRAPHY
+                </p>
+              </div>
             </div>
 
             <div className="lg:col-span-6 space-y-8">
