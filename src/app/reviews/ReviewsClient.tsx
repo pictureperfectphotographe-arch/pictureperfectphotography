@@ -6,6 +6,8 @@ import { ArrowUpRight, Star, MessageSquare } from "lucide-react";
 import ReviewsCarousel from "@/components/sections/ReviewsCarousel";
 import EditorialReviewSection from "@/components/ui/EditorialReviewSection";
 
+const GOOGLE_REVIEW_SUBMISSION_URL = "https://g.page/r/Cdc9y-iISwB0EB0/review";
+
 interface ReviewsClientProps {
   reviews: GoogleReview[];
   stats: {
@@ -62,7 +64,7 @@ export default function ReviewsClient({ reviews, stats }: ReviewsClientProps) {
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
             <a
-              href={stats.profileUrl}
+              href={GOOGLE_REVIEW_SUBMISSION_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 bg-white text-[#171717] border border-[#D8D2CA] text-[12px] font-medium tracking-wider uppercase hover:border-[#171717] transition-colors"
@@ -93,7 +95,7 @@ export default function ReviewsClient({ reviews, stats }: ReviewsClientProps) {
             </p>
             <div className="pt-2">
               <a
-                href={stats.profileUrl}
+                href={GOOGLE_REVIEW_SUBMISSION_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-[#171717] text-white text-[12px] font-medium tracking-wider uppercase hover:bg-neutral-800 transition-colors"
