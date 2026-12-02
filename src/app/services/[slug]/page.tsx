@@ -2,7 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { servicesData } from "@/data/services";
 import { portfolioProjects } from "@/data/projects";
 import { receptionGalleryPhotos } from "@/data/reception";
@@ -48,6 +48,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ServiceDetailPage({ params }: Props) {
   const { slug } = await params;
+  if (slug === "reception") {
+    redirect("/services/receptions");
+  }
   const service = servicesData.find((s) => s.slug === slug);
 
   if (!service) {
@@ -130,7 +133,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                 alt={service.title}
                 fill
                 priority
-                className="object-cover"
+                className={`object-cover ${service.objectPosition ?? "object-center"}`}
                 sizes="(max-width: 1024px) 100vw, 42vw"
               />
             </div>

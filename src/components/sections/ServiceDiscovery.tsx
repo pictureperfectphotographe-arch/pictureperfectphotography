@@ -57,7 +57,7 @@ function ServiceCard({ service, className, sizes, eager = false }: ServiceCardPr
         alt={`${service.title} by Picture Perfect Photography`}
         fill
         loading={eager ? "eager" : undefined}
-        className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+        className={`object-cover ${service.objectPosition ?? "object-center"} transition-transform duration-700 ease-out group-hover:scale-105`}
         sizes={sizes}
       />
 

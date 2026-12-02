@@ -8,7 +8,8 @@ export interface Service {
   description: string;
   features: string[];
   image: string;
-  category: "wedding" | "pre-wedding" | "maternity" | "baby" | "reception" | "events" | "films" | "production";
+  objectPosition?: string;
+  category: "wedding" | "pre-wedding" | "maternity" | "fashion" | "baby" | "reception" | "events" | "films" | "production";
 }
 
 export const servicesData: Service[] = [
@@ -28,7 +29,8 @@ export const servicesData: Service[] = [
       "High-Resolution Color Graded Digital Deliverables",
       "Dedicated Client Gallery & Archival Backup",
     ],
-    image: "/images/service_weddings.jpg",
+    image: "/images/services/weddings.jpg",
+    objectPosition: "object-[center_30%]",
     category: "wedding",
   },
   {
@@ -47,12 +49,52 @@ export const servicesData: Service[] = [
       "Short Teaser Film for Social Invitations",
       "Signature Color Graded Editorial Stills",
     ],
-    image: "/images/service_preweddings.jpg",
+    image: "/images/services/pre-weddings.jpg",
+    objectPosition: "object-[center_40%]",
     category: "pre-wedding",
   },
   {
-    id: "maternity",
+    id: "receptions",
     number: "03",
+    title: "RECEPTIONS",
+    titleDisplay: "RECEPTIONS",
+    slug: "receptions",
+    subtitle: "Grand Reception Portraits, Couple Entry & Evening Celebrations",
+    description:
+      "Refined, editorial coverage of your wedding reception—capturing grand couple portraits, stage elegance, warm family greetings, and high-energy evening celebrations.",
+    features: [
+      "Editorial Couple Portraits & Stage Styling Shots",
+      "Grand Couple Entry & Spotlight Moments",
+      "Candid Guest Interactions & Family Blessings",
+      "Dance Floor Energy & Evening Toast Coverage",
+      "High-Resolution Color Graded Digital Gallery",
+    ],
+    image: "/images/galleries/reception/cover.jpg",
+    category: "reception",
+  },
+  {
+    id: "fashion",
+    number: "04",
+    title: "FASHION",
+    titleDisplay: "FASHION",
+    slug: "fashion",
+    subtitle: "Editorial Fashion, Lookbooks & Designer Campaigns",
+    description:
+      "Refined editorial fashion photography crafted for designers, stylists, and personal lookbooks—balancing sculpted lighting, poise, and contemporary visual direction.",
+    features: [
+      "Concept Direction & Editorial Moodboarding",
+      "Studio & Architectural Location Lighting",
+      "Designer Lookbooks & Campaign Stills",
+      "Pose Direction & Styling Coordination",
+      "Color-Accurate Editorial Retouching",
+    ],
+    image: "/images/services/fashion.jpg",
+    objectPosition: "object-[center_35%]",
+    category: "fashion",
+  },
+  {
+    id: "maternity",
+    number: "05",
     title: "MATERNITY",
     titleDisplay: "MATERNITY",
     slug: "maternity",
@@ -66,46 +108,9 @@ export const servicesData: Service[] = [
       "Traditional Seemantham Puja Documentation",
       "Artistic Fine-Art Retouching",
     ],
-    image: "/images/service_maternity.jpg",
+    image: "/images/services/maternity.jpg",
+    objectPosition: "object-[center_32%]",
     category: "maternity",
-  },
-  {
-    id: "baby-cradles",
-    number: "04",
-    title: "BABY & CRADLES",
-    titleDisplay: "BABY &\nCRADLES",
-    slug: "baby-cradles",
-    subtitle: "Cradle Ceremonies, Naming Ceremonies & Milestones",
-    description:
-      "Gentle, patient documentation of your newborn's first milestones, candid baby smiles, and traditional family cradle celebrations.",
-    features: [
-      "Calm & Non-Intrusive Shooting Style",
-      "Cradle & Uyyala Ceremony Rituals",
-      "Naming Ceremony (Namakaran) Stills",
-      "Tender Moments with Grandparents & Family",
-      "High-Resolution Keepsake Gallery",
-    ],
-    image: "/images/service_baby.jpg",
-    category: "baby",
-  },
-  {
-    id: "reception",
-    number: "05",
-    title: "RECEPTION",
-    titleDisplay: "RECEPTION",
-    slug: "reception",
-    subtitle: "Grand Reception Portraits, Couple Entry & Evening Celebrations",
-    description:
-      "Refined, editorial coverage of your wedding reception—capturing grand couple portraits, stage elegance, warm family greetings, and high-energy evening celebrations.",
-    features: [
-      "Editorial Couple Portraits & Stage Styling Shots",
-      "Grand Couple Entry & Spotlight Moments",
-      "Candid Guest Interactions & Family Blessings",
-      "Dance Floor Energy & Evening Toast Coverage",
-      "High-Resolution Color Graded Digital Gallery",
-    ],
-    image: "/images/galleries/reception/cover.jpg",
-    category: "reception",
   },
 ];
 

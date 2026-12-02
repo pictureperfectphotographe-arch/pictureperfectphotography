@@ -7,7 +7,7 @@ import { ArrowUpRight, Check, ArrowRight } from "lucide-react";
 export const metadata = {
   title: "Services | Picture Perfect Photography",
   description:
-    "Explore our complete photography and cinematic film services in Hyderabad: Weddings, Pre-Weddings, Maternity, Baby & Cradle Ceremonies, Reception, Drone & Heirloom Albums.",
+    "Explore our complete photography and cinematic film services in Hyderabad: Weddings, Pre-Weddings, Receptions, Fashion, Maternity, Drone & Heirloom Albums.",
 };
 
 export default function ServicesPage() {
@@ -51,7 +51,7 @@ export default function ServicesPage() {
                       src={service.image}
                       alt={service.title}
                       fill
-                      className="object-cover transition-transform duration-700 hover:scale-103"
+                      className={`object-cover ${service.objectPosition ?? "object-center"} transition-transform duration-700 hover:scale-103`}
                       sizes="(max-width: 1024px) 100vw, 50vw"
                     />
                   </div>
