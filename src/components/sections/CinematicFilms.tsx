@@ -48,7 +48,7 @@ export default function CinematicFilms() {
                 {isPlaying ? (
                   <div className="relative aspect-video w-full overflow-hidden bg-black shadow-xs border border-[#D8D2CA]">
                     <iframe
-                      src={`https://www.youtube-nocookie.com/embed/${film.youtubeId}?autoplay=1&enablejsapi=1&rel=0&fs=1`}
+                      src={`https://www.youtube-nocookie.com/embed/${film.youtubeId}?autoplay=1&controls=1&enablejsapi=1&rel=0&fs=1`}
                       title={film.title}
                       className="w-full h-full border-0"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"

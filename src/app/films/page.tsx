@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { filmsData, FilmItem } from "@/data/films";
+import { allFilmsData, FilmItem } from "@/data/films";
 import VideoModal from "@/components/ui/VideoModal";
 import { Play, ArrowUpRight, Film, Music, Sparkles } from "lucide-react";
 
@@ -33,7 +33,7 @@ export default function FilmsPage() {
       <section className="py-16 md:py-24">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
-            {filmsData.map((film) => (
+            {allFilmsData.map((film) => (
               <div
                 key={film.id}
                 onClick={() => setActiveFilm(film)}
