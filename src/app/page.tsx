@@ -1,4 +1,5 @@
 import HeroCollage from "@/components/sections/HeroCollage";
+import FounderStory from "@/components/sections/FounderStory";
 import Philosophy from "@/components/sections/Philosophy";
 import StoriesInMotion from "@/components/sections/StoriesInMotion";
 import ServiceDiscovery from "@/components/sections/ServiceDiscovery";
@@ -14,6 +15,9 @@ export default function Home() {
     <div className="flex flex-col w-full bg-[#FAF9F6]">
       {/* SECTION 02: Floating Collage Hero */}
       <HeroCollage />
+
+      {/* FOUNDER STORY: Handwritten Note */}
+      <FounderStory />
 
       {/* SECTION 03: Editorial Brand Philosophy */}
       <Philosophy />
