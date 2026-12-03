@@ -48,19 +48,19 @@ export default function FounderStory() {
   return (
     <section
       aria-label="Founder story"
-      className="w-full bg-[#FAF9F6] pt-9 pb-8 px-6 sm:pt-12 sm:pb-10 sm:px-9 md:pt-14 md:pb-11 md:px-10 xl:pt-16 xl:pb-12 xl:px-12"
+      className="w-full bg-[#FAF9F6] py-8 px-6 sm:px-9 md:py-12 md:px-10 xl:px-12"
     >
-      <div className="w-full max-w-[1160px] mx-auto">
+      <div className="w-full max-w-[1000px] mx-auto">
         <div
           ref={contentRef}
-          className={`${stalemate.className} mx-auto text-center font-normal text-[#650D1B] text-[27px] min-[390px]:text-[29px] sm:text-[34px] md:text-[36px] lg:text-[38px] xl:text-[48px] leading-[1.52] md:leading-[1.5] space-y-[22px] sm:space-y-[24px] md:space-y-[28px] xl:space-y-[32px] tracking-normal lowercase`}
+          className={`${stalemate.className} mx-auto text-center font-normal text-[#650D1B] text-[32px] min-[390px]:text-[34px] sm:text-[38px] md:text-[42px] lg:text-[44px] xl:text-[46px] leading-[1.3] space-y-[18px] md:space-y-[24px] tracking-normal`}
         >
-          <p className="max-w-[540px] lg:max-w-[560px] xl:max-w-[640px] mx-auto text-balance">
-            hi, i&apos;m srujan, the founder and creative mind behind picture
-            perfect photography.
+          <p className="text-balance">
+            Hi, I&apos;m Srujan, the founder and creative mind behind Picture
+            Perfect Photography.
           </p>
-          <p className="max-w-[680px] lg:max-w-[720px] xl:max-w-[820px] mx-auto">
-            what began as a passion during my school days, with one camera and a
+          <p className="text-balance">
+            What began as a passion during my school days, with one camera and a
             dream, has grown into a team dedicated to capturing real emotions,
             meaningful moments and memories that live beyond generations.
           </p>
