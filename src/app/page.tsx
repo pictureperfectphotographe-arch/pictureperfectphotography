@@ -6,7 +6,6 @@ import ServiceDiscovery from "@/components/sections/ServiceDiscovery";
 import FeaturedGallery from "@/components/sections/FeaturedGallery";
 import CinematicFilms from "@/components/sections/CinematicFilms";
 import FullscreenWeddingFilm from "@/components/sections/FullscreenWeddingFilm";
-import OfferingsAccordion from "@/components/sections/OfferingsAccordion";
 import ProcessTimeline from "@/components/sections/ProcessTimeline";
 import LeadEnquiry from "@/components/sections/LeadEnquiry";
 
@@ -37,13 +36,10 @@ export default function Home() {
       {/* SECTION 07: OUR FILMS — PRESS PLAY ON love (Cinematic Films) */}
       <CinematicFilms />
 
-      {/* SECTION 08: Your Day, Your Way (Offerings Accordion) */}
-      <OfferingsAccordion />
-
-      {/* SECTION 09: Four Steps to Forever (Process Timeline) */}
+      {/* SECTION 08: Four Steps to Forever (Process Timeline) */}
       <ProcessTimeline />
 
-      {/* SECTION 10: Lead Enquiry (Your Story, Next?) */}
+      {/* SECTION 09: Lead Enquiry (Your Story, Next?) */}
       <LeadEnquiry />
     </div>
   );
