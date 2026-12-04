@@ -147,12 +147,12 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 4: Oversized Editorial Brand Typography (Span 3) - Visible and Intentional #777777 */}
+          {/* Column 4: Oversized Editorial Brand Signature (Span 3) - Visible and Intentional #777777 */}
           <div className="lg:col-span-3 flex flex-col justify-end pt-6 md:pt-0">
-            <div className="font-display uppercase tracking-[-0.02em] leading-[0.88] text-[#777777] text-left text-[clamp(44px,13vw,62px)] md:text-[clamp(36px,4.8vw,46px)] lg:text-[clamp(32px,2.6vw,42px)] xl:text-[clamp(36px,2.9vw,48px)] select-none">
-              <span className="block whitespace-nowrap">PICTURE</span>
-              <span className="block whitespace-nowrap">PERFECT</span>
-              <span className="block whitespace-nowrap">PHOTOGRAPHY</span>
+            <div className="font-display font-normal not-italic tracking-[-0.015em] leading-[0.98] text-[#777777] text-left text-[clamp(34px,10.5vw,50px)] md:text-[clamp(30px,4vw,42px)] lg:text-[clamp(26px,2.3vw,36px)] xl:text-[clamp(32px,2.5vw,42px)] select-none">
+              <span className="block whitespace-nowrap">Picture</span>
+              <span className="block whitespace-nowrap">Perfect</span>
+              <span className="block whitespace-nowrap">Photography</span>
             </div>
           </div>
         </div>

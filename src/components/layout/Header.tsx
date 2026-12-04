@@ -203,10 +203,10 @@ export default function Header() {
               key={item.label}
               href={item.href}
               onClick={closeMobileMenu}
-              className={`font-display text-[26px] tracking-tight uppercase ${
+              className={`font-body text-[22px] tracking-[0.12em] uppercase ${
                 pathname === item.href
                   ? "text-[#171717] font-semibold"
-                  : "text-[#777777] hover:text-[#171717]"
+                  : "text-[#777777] font-medium hover:text-[#171717]"
               }`}
             >
               {item.label}

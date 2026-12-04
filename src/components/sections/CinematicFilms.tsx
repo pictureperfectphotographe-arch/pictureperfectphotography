@@ -18,11 +18,8 @@ export default function CinematicFilms() {
             <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-2">
               OUR FILMS
             </span>
-            <h2 className="font-display text-[42px] sm:text-[54px] md:text-[68px] leading-[0.92] text-[#171717] uppercase tracking-[-0.015em]">
-              LOVE, IN{" "}
-              <span className="font-editorial text-[44px] sm:text-[56px] md:text-[72px] lowercase font-normal italic tracking-normal text-[#171717]">
-                motion.
-              </span>
+            <h2 className="font-display font-normal not-italic text-[38px] sm:text-[48px] md:text-[56px] lg:text-[64px] leading-[1.08] text-[#171717] tracking-[-0.015em]">
+              Love, In Motion.
             </h2>
           </div>
 
@@ -95,7 +92,7 @@ export default function CinematicFilms() {
                   <span className="block text-[10px] uppercase tracking-[0.2em] text-[#777777] font-medium mb-1">
                     {film.category || "Cinematic Wedding Film"}
                   </span>
-                  <h3 className="font-editorial italic font-normal text-[20px] sm:text-[22px] md:text-[24px] text-[#171717] tracking-tight leading-snug">
+                  <h3 className="font-display font-normal not-italic text-[21px] sm:text-[22px] md:text-[24px] text-[#171717] tracking-[-0.01em] leading-[1.25]">
                     {film.title}
                   </h3>
                 </div>

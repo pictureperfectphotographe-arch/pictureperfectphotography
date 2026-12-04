@@ -14,15 +14,12 @@ export default function Philosophy() {
             <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-4">
               OUR PHILOSOPHY —
             </span>
-            <h2 className="font-display text-[44px] sm:text-[56px] md:text-[68px] lg:text-[76px] leading-[0.92] text-[#171717] uppercase tracking-[-0.015em]">
-              REAL.
+            <h2 className="font-display font-normal not-italic text-[38px] sm:text-[50px] md:text-[58px] lg:text-[66px] xl:text-[72px] leading-[1.08] text-[#171717] tracking-[-0.015em]">
+              Real.
               <br />
-              EMOTIONAL.
+              Emotional.
               <br />
-              TIMELESS{" "}
-              <span className="font-editorial text-[48px] sm:text-[62px] md:text-[76px] lg:text-[84px] lowercase font-normal italic tracking-normal text-[#171717]">
-                stories.
-              </span>
+              Timeless Stories.
             </h2>
           </div>
 

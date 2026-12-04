@@ -49,12 +49,12 @@ export default function LeadEnquiry() {
               <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#B5B5B5] uppercase mb-3">
                 LET&apos;S CREATE TOGETHER
               </span>
-              <h2 className="font-display text-[48px] sm:text-[60px] md:text-[72px] lg:text-[80px] leading-[0.92] text-white uppercase tracking-[-0.015em] mb-6">
-                YOUR STORY,
+              <h2 className="font-display font-normal not-italic text-[40px] sm:text-[52px] md:text-[62px] lg:text-[70px] leading-[1.08] text-white tracking-[-0.015em] mb-6">
+                Your Story,
                 <br />
-                <span className="font-editorial lowercase italic font-normal text-[52px] sm:text-[66px] md:text-[80px] lg:text-[88px] text-white inline-flex items-center gap-2">
-                  next?
-                  <ArrowUpRight className="w-10 h-10 md:w-14 md:h-14 stroke-[1.5] text-white inline-block -mt-2" />
+                <span className="inline-flex items-center gap-2">
+                  Next?
+                  <ArrowUpRight className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 stroke-[1.25] text-white inline-block" />
                 </span>
               </h2>
               <p className="font-body text-[15px] md:text-[16px] text-[#B5B5B5] leading-relaxed max-w-sm mb-8">
@@ -84,8 +84,8 @@ export default function LeadEnquiry() {
             {status === "success" ? (
               <div className="py-12 text-center flex flex-col items-center justify-center animate-fadeIn">
                 <CheckCircle2 className="w-14 h-14 text-white mb-4 stroke-1" />
-                <h3 className="font-display text-[28px] uppercase tracking-tight text-white mb-2">
-                  THANK YOU, {formData.name.toUpperCase()}!
+                <h3 className="font-display font-normal not-italic text-[28px] tracking-[-0.01em] text-white mb-2">
+                  Thank You, {formData.name}!
                 </h3>
                 <p className="text-[15px] text-[#B5B5B5] max-w-md mx-auto mb-6">
                   Your enquiry has been received. Our lead coordinator in Manikonda, Hyderabad will review your event details and respond within 24 hours.

@@ -79,7 +79,7 @@ export default function Lightbox({ project, onClose }: LightboxProps) {
             <span className="text-[10px] uppercase tracking-[0.2em] text-neutral-400 font-medium">
               {project.category}
             </span>
-            <h3 className="font-display text-[22px] md:text-[26px] tracking-tight uppercase text-white leading-tight">
+            <h3 className="font-display font-normal not-italic text-[22px] md:text-[26px] tracking-[-0.01em] text-white leading-[1.2]">
               {project.title}
             </h3>
           </div>

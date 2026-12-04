@@ -19,11 +19,8 @@ export default function ServicesPage() {
           <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-4">
             OUR DISCIPLINES & SERVICES
           </span>
-          <h1 className="font-display text-[52px] sm:text-[68px] md:text-[84px] leading-[0.92] text-[#171717] uppercase tracking-tight max-w-4xl">
-            CRAFTED FOR YOUR{" "}
-            <span className="font-editorial lowercase italic font-normal text-[56px] sm:text-[76px] md:text-[96px]">
-              milestones.
-            </span>
+          <h1 className="font-display font-normal not-italic text-[42px] sm:text-[56px] md:text-[72px] leading-[1.06] text-[#171717] tracking-[-0.015em] max-w-4xl">
+            Crafted for Your Milestones.
           </h1>
           <p className="font-body text-[16px] md:text-[18px] text-[#777777] max-w-2xl mt-6 leading-relaxed">
             From multi-day Telugu wedding celebrations to intimate cradle ceremonies, our multidisciplinary team provides comprehensive photographic and cinematic documentation.
@@ -63,10 +60,10 @@ export default function ServicesPage() {
                     <span className="text-[12px] font-medium tracking-widest text-[#777777] uppercase font-body">
                       SERVICE {service.number}
                     </span>
-                    <h2 className="font-display text-[36px] sm:text-[44px] uppercase tracking-tight text-[#171717] leading-none mt-1">
+                    <h2 className="font-display font-normal not-italic text-[34px] sm:text-[42px] tracking-[-0.015em] text-[#171717] leading-[1.1] mt-1">
                       {service.title}
                     </h2>
-                    <p className="font-editorial text-[20px] md:text-[22px] text-[#444444] mt-1">
+                    <p className="font-body text-[15px] md:text-[16px] text-[#555555] mt-2">
                       {service.subtitle}
                     </p>
                   </div>
@@ -119,8 +116,8 @@ export default function ServicesPage() {
             <span className="text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase block mb-2">
               EQUIPMENT & CAPABILITIES
             </span>
-            <h2 className="font-display text-[38px] md:text-[50px] uppercase tracking-tight text-[#171717] leading-none">
-              PRODUCTION OFFERINGS
+            <h2 className="font-display font-normal not-italic text-[36px] md:text-[48px] tracking-[-0.015em] text-[#171717] leading-[1.1]">
+              Production Offerings
             </h2>
           </div>
 
@@ -130,7 +127,7 @@ export default function ServicesPage() {
                 <span className="text-[12px] font-semibold tracking-widest text-[#777777]">
                   {item.number}
                 </span>
-                <h3 className="font-display text-[20px] uppercase tracking-tight text-[#171717]">
+                <h3 className="font-display font-normal not-italic text-[21px] tracking-[-0.01em] text-[#171717] leading-[1.2]">
                   {item.title}
                 </h3>
                 <p className="text-[13px] text-[#555555] font-body leading-relaxed">

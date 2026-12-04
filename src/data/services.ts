@@ -16,8 +16,8 @@ export const servicesData: Service[] = [
   {
     id: "weddings",
     number: "01",
-    title: "WEDDINGS",
-    titleDisplay: "WEDDINGS",
+    title: "Weddings",
+    titleDisplay: "Weddings",
     slug: "weddings",
     subtitle: "Candid, Traditional & Contemporary Wedding Photography",
     description:
@@ -36,8 +36,8 @@ export const servicesData: Service[] = [
   {
     id: "pre-weddings",
     number: "02",
-    title: "PRE-WEDDINGS",
-    titleDisplay: "PRE-\nWEDDINGS",
+    title: "Pre-Weddings",
+    titleDisplay: "Pre-Weddings",
     slug: "pre-weddings",
     subtitle: "Cinematic Couple Portraits & Concept Shoots",
     description:
@@ -56,8 +56,8 @@ export const servicesData: Service[] = [
   {
     id: "receptions",
     number: "03",
-    title: "RECEPTIONS",
-    titleDisplay: "RECEPTIONS",
+    title: "Receptions",
+    titleDisplay: "Receptions",
     slug: "receptions",
     subtitle: "Grand Reception Portraits, Couple Entry & Evening Celebrations",
     description:
@@ -75,8 +75,8 @@ export const servicesData: Service[] = [
   {
     id: "fashion",
     number: "04",
-    title: "FASHION",
-    titleDisplay: "FASHION",
+    title: "Fashion",
+    titleDisplay: "Fashion",
     slug: "fashion",
     subtitle: "Editorial Fashion, Lookbooks & Designer Campaigns",
     description:
@@ -95,8 +95,8 @@ export const servicesData: Service[] = [
   {
     id: "maternity",
     number: "05",
-    title: "MATERNITY",
-    titleDisplay: "MATERNITY",
+    title: "Maternity",
+    titleDisplay: "Maternity",
     slug: "maternity",
     subtitle: "Maternity Portraits & Seemantham Celebrations",
     description:
@@ -117,35 +117,35 @@ export const servicesData: Service[] = [
 export const productionOfferings = [
   {
     number: "01",
-    title: "CANDID PHOTOGRAPHY",
+    title: "Candid Photography",
     slug: "candid-photography",
     description:
       "Unposed, authentic moments captured as they unfold naturally. Our photographers blend seamlessly into your celebrations to capture raw emotions, stolen glances, and tearful smiles without disrupting the flow of the ceremony.",
   },
   {
     number: "02",
-    title: "VIDEOGRAPHY & CINEMATIC FILMS",
+    title: "Videography & Cinematic Films",
     slug: "videography-cinematic-films",
     description:
       "High-definition filmmaking with cinema-grade color grading, professional audio capture, and masterfully edited narrative trailers that bring every emotional beat back to life.",
   },
   {
     number: "03",
-    title: "DRONE COVERAGE",
+    title: "Drone Coverage",
     slug: "drone-coverage",
     description:
       "Licensed aerial cinematography delivering sweeping establishing shots of your wedding venues, outdoor mandaps, processions, and scenic celebrations from dramatic perspectives.",
   },
   {
     number: "04",
-    title: "ALBUMS & PRINTING",
+    title: "Albums & Printing",
     slug: "albums-printing",
     description:
       "Handcrafted heirloom photo albums featuring archival photographic paper, lay-flat panoramic binding, genuine leather or linen covers, and bespoke typography layouts.",
   },
   {
     number: "05",
-    title: "EVENT COVERAGE",
+    title: "Event Coverage",
     slug: "event-coverage",
     description:
       "End-to-end multi-camera production for large-scale Indian celebrations, corporate gatherings, and multi-day festivities with synchronized teams and dedicated production management.",

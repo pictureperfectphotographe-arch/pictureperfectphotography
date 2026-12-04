@@ -160,8 +160,8 @@ export default function EditorialReviewSection({
           {/* Left Column: Review Content (Centered horizontally and vertically) */}
           <div className="lg:col-span-7 flex flex-col items-center justify-center text-center order-2 lg:order-1">
             <div className="w-full max-w-[720px] mx-auto flex flex-col items-center">
-              {/* Review Heading (Bodoni Moda Italic, 36–42px, centered) */}
-              <h3 className="font-editorial italic font-normal text-[28px] sm:text-[34px] md:text-[38px] lg:text-[42px] leading-[1.22] text-[#171717] tracking-tight text-center mb-6 md:mb-8 transition-opacity duration-300">
+              {/* Review Heading (Libre Caslon Display Regular 400, centered) */}
+              <h3 className="font-display font-normal not-italic text-[26px] sm:text-[32px] md:text-[36px] lg:text-[40px] leading-[1.26] text-[#171717] tracking-[-0.01em] text-center mb-6 md:mb-8 transition-opacity duration-300">
                 {currentReview.heading}
               </h3>
 

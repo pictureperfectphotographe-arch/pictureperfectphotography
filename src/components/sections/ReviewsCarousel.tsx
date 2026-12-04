@@ -288,7 +288,7 @@ export default function ReviewsCarousel({ reviews }: ReviewsCarouselProps) {
                   </div>
 
                   {/* MIDDLE: Genuine Customer Review Quotation */}
-                  <blockquote className="font-editorial text-[17px] sm:text-[18px] md:text-[19px] leading-[1.65] text-[#171717] italic">
+                  <blockquote className="font-display font-normal not-italic text-[18px] sm:text-[19px] md:text-[20px] leading-[1.58] text-[#171717]">
                     &ldquo;{item.text}&rdquo;
                   </blockquote>
                 </div>

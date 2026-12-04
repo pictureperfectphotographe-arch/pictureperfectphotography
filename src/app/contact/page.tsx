@@ -18,11 +18,8 @@ export default function ContactPage() {
           <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-4">
             START THE CONVERSATION
           </span>
-          <h1 className="font-display text-[52px] sm:text-[68px] md:text-[84px] leading-[0.92] text-[#171717] uppercase tracking-tight max-w-4xl">
-            LET&apos;S TALK ABOUT YOUR{" "}
-            <span className="font-editorial lowercase italic font-normal text-[56px] sm:text-[76px] md:text-[96px]">
-              story.
-            </span>
+          <h1 className="font-display font-normal not-italic text-[42px] sm:text-[56px] md:text-[72px] leading-[1.06] text-[#171717] tracking-[-0.015em] max-w-4xl">
+            Let&apos;s Talk About Your Story.
           </h1>
           <p className="font-body text-[16px] md:text-[18px] text-[#777777] max-w-2xl mt-6 leading-relaxed">
             Whether you are planning a multi-day Telugu wedding, an intimate cradle ceremony, or a cinematic pre-wedding shoot, we would love to hear from you.
@@ -37,7 +34,7 @@ export default function ContactPage() {
               </span>
               <a
                 href={`tel:${siteConfig.contact.phone}`}
-                className="font-display text-[18px] uppercase text-[#171717] hover:underline block"
+                className="font-display font-normal not-italic text-[19px] text-[#171717] hover:underline block"
               >
                 {siteConfig.contact.phoneDisplay}
               </a>
@@ -50,7 +47,7 @@ export default function ContactPage() {
               </span>
               <a
                 href={`mailto:${siteConfig.contact.email}`}
-                className="font-display text-[14px] uppercase text-[#171717] hover:underline block truncate"
+                className="font-body font-medium text-[13px] text-[#171717] hover:underline block truncate"
               >
                 {siteConfig.contact.email}
               </a>
@@ -61,7 +58,7 @@ export default function ContactPage() {
               <span className="text-[11px] uppercase tracking-wider text-[#777777] block font-body">
                 Base Studio
               </span>
-              <span className="font-display text-[18px] uppercase text-[#171717] block">
+              <span className="font-display font-normal not-italic text-[19px] text-[#171717] block">
                 Manikonda, Hyderabad
               </span>
             </div>
@@ -71,7 +68,7 @@ export default function ContactPage() {
               <span className="text-[11px] uppercase tracking-wider text-[#777777] block font-body">
                 Coverage
               </span>
-              <span className="font-display text-[18px] uppercase text-[#171717] block">
+              <span className="font-display font-normal not-italic text-[19px] text-[#171717] block">
                 Available Pan-India
               </span>
             </div>

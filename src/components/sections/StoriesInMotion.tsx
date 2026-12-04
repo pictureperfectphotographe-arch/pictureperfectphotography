@@ -314,10 +314,10 @@ export default function StoriesInMotion() {
       className="relative w-full bg-[#52060F] text-[#FAF9F6] py-[24px] sm:py-[36px] lg:py-[44px] overflow-hidden border-y border-[#FAF9F6]/15 select-none"
     >
       <div className="w-[95vw] mx-auto relative">
-        {/* Main Section Heading: Cormorant Garamond SemiBold Normal (Title Case) */}
+        {/* Main Section Heading: Libre Caslon Display Regular 400 (Title Case) */}
         <div className="mb-[24px] sm:mb-[28px] md:mb-[30px]">
-          <h2 className="font-cormorant font-semibold not-italic text-[42px] md:text-[58px] lg:text-[76px] leading-[1.1] tracking-[-0.02em] text-[#FAF9F6] text-center select-none">
-            Stories In Motion
+          <h2 className="font-display font-normal not-italic text-[36px] sm:text-[46px] md:text-[56px] lg:text-[68px] leading-[1.1] tracking-[-0.015em] text-[#FAF9F6] text-center select-none">
+            Stories in Motion.
           </h2>
         </div>
 

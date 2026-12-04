@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { galleryStories, GalleryCategory, isCoupleStory } from "@/data/galleries";
+import { galleryStories, GalleryCategory } from "@/data/galleries";
 
 const categories: ("ALL" | GalleryCategory)[] = [
   "ALL",
@@ -33,11 +33,8 @@ export default function PortfolioPage() {
           <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-4">
             CURATED STORIES
           </span>
-          <h1 className="font-display text-[52px] sm:text-[68px] md:text-[84px] leading-[0.92] text-[#171717] uppercase tracking-tight max-w-4xl">
-            A CURATED ARCHIVE OF{" "}
-            <span className="font-editorial lowercase italic font-normal text-[56px] sm:text-[76px] md:text-[96px]">
-              emotions.
-            </span>
+          <h1 className="font-display font-normal not-italic text-[42px] sm:text-[56px] md:text-[72px] leading-[1.06] text-[#171717] tracking-[-0.015em] max-w-4xl">
+            A Curated Archive of Emotions.
           </h1>
           <p className="font-body text-[16px] md:text-[18px] text-[#777777] max-w-2xl mt-6 leading-relaxed">
             Every celebration documented as a unique photographic story. Explore authentic couple galleries, family milestones, and sacred ceremonies captured with natural light and deliberate editorial composition.
@@ -90,13 +87,7 @@ export default function PortfolioPage() {
 
                   {/* Couple / Event Name & CTA BELOW the photograph */}
                   <div className="pt-4 flex items-center justify-between gap-4">
-                    <h2
-                      className={
-                        isCoupleStory(story)
-                          ? "font-cormorant italic font-normal text-[26px] sm:text-[28px] text-[#171717] leading-tight transition-colors duration-200 group-hover:text-[#555555]"
-                          : "font-display text-[22px] sm:text-[24px] uppercase tracking-tight text-[#171717] leading-tight transition-colors duration-200 group-hover:text-[#555555]"
-                      }
-                    >
+                    <h2 className="font-display font-normal not-italic text-[24px] sm:text-[26px] text-[#171717] leading-[1.18] tracking-[-0.01em] transition-colors duration-200 group-hover:text-[#555555]">
                       {story.title}
                     </h2>
 
@@ -112,7 +103,7 @@ export default function PortfolioPage() {
 
           {filteredStories.length === 0 && (
             <div className="py-20 text-center">
-              <p className="font-display text-[24px] uppercase text-[#171717]">
+              <p className="font-display font-normal not-italic text-[24px] text-[#171717]">
                 No stories found in this category
               </p>
               <button

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { libreCaslonDisplay, dmSans } from "@/app/fonts";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
@@ -60,7 +61,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full bg-[#FAF9F6]">
+    <html
+      lang="en"
+      className={`h-full bg-[#FAF9F6] ${libreCaslonDisplay.variable} ${dmSans.variable}`}
+    >
       <body className="min-h-full flex flex-col bg-[#FAF9F6] text-[#171717] antialiased selection:bg-[#171717] selection:text-white">
         <Header />
         <main className="flex-1 w-full bg-[#FAF9F6]">{children}</main>

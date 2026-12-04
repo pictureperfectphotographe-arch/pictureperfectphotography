@@ -18,11 +18,8 @@ export default function AboutPage() {
           <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-4">
             OUR STORY & CAPABILITIES
           </span>
-          <h1 className="font-display text-[52px] sm:text-[68px] md:text-[84px] leading-[0.92] text-[#171717] uppercase tracking-tight max-w-4xl">
-            DOCUMENTING LIFE WITH{" "}
-            <span className="font-editorial lowercase italic font-normal text-[56px] sm:text-[76px] md:text-[96px]">
-              soul.
-            </span>
+          <h1 className="font-display font-normal not-italic text-[42px] sm:text-[56px] md:text-[72px] leading-[1.06] text-[#171717] tracking-[-0.015em] max-w-4xl">
+            Documenting Life with Soul.
           </h1>
           <p className="font-body text-[16px] md:text-[18px] text-[#777777] max-w-2xl mt-6 leading-relaxed">
             Established in 2021 in Manikonda, Hyderabad, Picture Perfect Photography is an editorial photography and cinematic filmmaking studio dedicated to capturing genuine emotions, sacred rituals, and joyful family celebrations across India.
@@ -47,7 +44,7 @@ export default function AboutPage() {
               </div>
 
               <div className="mt-5">
-                <p className="font-editorial italic text-[24px] md:text-[28px] text-[#171717] leading-tight">
+                <p className="font-display font-normal not-italic text-[24px] md:text-[28px] text-[#171717] leading-[1.2]">
                   Srujan Patha
                 </p>
                 <p className="text-[11px] font-semibold tracking-[0.2em] text-[#777777] uppercase font-body mt-1">
@@ -64,8 +61,8 @@ export default function AboutPage() {
                 <span className="block text-[11px] font-semibold tracking-[0.2em] text-[#777777] uppercase mb-2">
                   ESTABLISHED 2021
                 </span>
-                <h2 className="font-display text-[36px] sm:text-[44px] uppercase tracking-tight text-[#171717] leading-tight">
-                  ARTISTIC VISION, UNCOMPROMISING PRODUCTION
+                <h2 className="font-display font-normal not-italic text-[34px] sm:text-[42px] tracking-[-0.015em] text-[#171717] leading-[1.12]">
+                  Artistic Vision, Uncompromising Production
                 </h2>
               </div>
 
@@ -75,7 +72,7 @@ export default function AboutPage() {
 
               <div className="grid grid-cols-2 gap-6 pt-4 border-t border-[#D8D2CA]">
                 <div>
-                  <span className="font-display text-[32px] md:text-[40px] text-[#171717] block">
+                  <span className="font-display font-normal not-italic text-[32px] md:text-[40px] text-[#171717] block leading-[1.1]">
                     2021
                   </span>
                   <span className="text-[12px] uppercase tracking-wider text-[#777777] font-medium font-body">
@@ -83,8 +80,8 @@ export default function AboutPage() {
                   </span>
                 </div>
                 <div>
-                  <span className="font-display text-[32px] md:text-[40px] text-[#171717] block">
-                    PAN-INDIA
+                  <span className="font-display font-normal not-italic text-[32px] md:text-[40px] text-[#171717] block leading-[1.1]">
+                    Pan-India
                   </span>
                   <span className="text-[12px] uppercase tracking-wider text-[#777777] font-medium font-body">
                     Destination Travel
@@ -113,16 +110,16 @@ export default function AboutPage() {
             <span className="text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase block mb-2">
               PRODUCTION CAPABILITIES
             </span>
-            <h2 className="font-display text-[36px] md:text-[48px] uppercase tracking-tight text-[#171717]">
-              WHAT SETS US APART
+            <h2 className="font-display font-normal not-italic text-[34px] md:text-[46px] tracking-[-0.015em] text-[#171717] leading-[1.1]">
+              What Sets Us Apart
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="bg-white p-8 border border-[#D8D2CA] space-y-4">
               <Camera className="w-8 h-8 text-[#171717] stroke-1" />
-              <h3 className="font-display text-[22px] uppercase tracking-tight text-[#171717]">
-                FULL PRODUCTION CREW
+              <h3 className="font-display font-normal not-italic text-[22px] tracking-[-0.01em] text-[#171717] leading-[1.2]">
+                Full Production Crew
               </h3>
               <p className="text-[14px] text-[#777777] font-body leading-relaxed">
                 Multi-camera cinematic setups, synchronized audio capture, licensed drone cinematography, and dedicated backup equipment for zero-downtime event coverage.
@@ -131,8 +128,8 @@ export default function AboutPage() {
 
             <div className="bg-white p-8 border border-[#D8D2CA] space-y-4">
               <Award className="w-8 h-8 text-[#171717] stroke-1" />
-              <h3 className="font-display text-[22px] uppercase tracking-tight text-[#171717]">
-                EDITORIAL COLOR GRADING
+              <h3 className="font-display font-normal not-italic text-[22px] tracking-[-0.01em] text-[#171717] leading-[1.2]">
+                Editorial Color Grading
               </h3>
               <p className="text-[14px] text-[#777777] font-body leading-relaxed">
                 Our in-house post-production artists color grade every deliverable individually, honoring natural skin tones, ceremonial hues, and timeless cinematic color profiles.
@@ -141,8 +138,8 @@ export default function AboutPage() {
 
             <div className="bg-white p-8 border border-[#D8D2CA] space-y-4">
               <ShieldCheck className="w-8 h-8 text-[#171717] stroke-1" />
-              <h3 className="font-display text-[22px] uppercase tracking-tight text-[#171717]">
-                ARCHIVAL BACKUP & CARE
+              <h3 className="font-display font-normal not-italic text-[22px] tracking-[-0.01em] text-[#171717] leading-[1.2]">
+                Archival Backup &amp; Care
               </h3>
               <p className="text-[14px] text-[#777777] font-body leading-relaxed">
                 Dual memory card redundancy during shoots, high-speed mirrored cloud backups, and long-term file preservation so your memories remain safe forever.

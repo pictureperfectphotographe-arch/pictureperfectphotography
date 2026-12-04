@@ -48,7 +48,7 @@ export default function ClientAccessGate({
           CONFIDENTIAL CLIENT ARCHIVE
         </span>
 
-        <h1 className="font-display text-[36px] sm:text-[44px] uppercase tracking-tight text-[#171717] leading-tight">
+        <h1 className="font-display font-normal not-italic text-[34px] sm:text-[42px] tracking-[-0.015em] text-[#171717] leading-[1.12]">
           {galleryTitle}
         </h1>
         <p className="text-[13px] uppercase tracking-[0.18em] text-[#777777] font-medium mt-1 mb-8">

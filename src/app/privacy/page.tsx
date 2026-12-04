@@ -14,8 +14,8 @@ export default function PrivacyPage() {
           <span className="text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase block mb-2 font-body">
             CLIENT CONFIDENTIALITY & DATA
           </span>
-          <h1 className="font-display text-[44px] md:text-[60px] uppercase tracking-tight text-[#171717] leading-tight">
-            PRIVACY POLICY
+          <h1 className="font-display font-normal not-italic text-[40px] md:text-[54px] tracking-[-0.015em] text-[#171717] leading-[1.1]">
+            Privacy Policy
           </h1>
           <p className="text-[13px] text-[#777777] font-body mt-2">
             Last updated: November 2026 • Picture Perfect Photography, Manikonda, Hyderabad
@@ -24,7 +24,7 @@ export default function PrivacyPage() {
 
         <div className="prose prose-neutral max-w-none space-y-6 text-[15px] text-[#444444] font-body leading-relaxed">
           <section className="space-y-3">
-            <h2 className="font-display text-[22px] uppercase text-[#171717]">
+            <h2 className="font-display font-normal not-italic text-[22px] text-[#171717] leading-[1.2]">
               1. Information We Collect
             </h2>
             <p>
@@ -33,7 +33,7 @@ export default function PrivacyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="font-display text-[22px] uppercase text-[#171717]">
+            <h2 className="font-display font-normal not-italic text-[22px] text-[#171717] leading-[1.2]">
               2. Photography & Client Privacy
             </h2>
             <p>
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="font-display text-[22px] uppercase text-[#171717]">
+            <h2 className="font-display font-normal not-italic text-[22px] text-[#171717] leading-[1.2]">
               3. Data Security & Archival Storage
             </h2>
             <p>
@@ -51,7 +51,7 @@ export default function PrivacyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="font-display text-[22px] uppercase text-[#171717]">
+            <h2 className="font-display font-normal not-italic text-[22px] text-[#171717] leading-[1.2]">
               4. Contact Us
             </h2>
             <p>

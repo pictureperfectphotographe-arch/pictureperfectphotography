@@ -17,11 +17,8 @@ export default function FilmsPage() {
           <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-4">
             CINEMATIC WEDDING FILMS
           </span>
-          <h1 className="font-display text-[52px] sm:text-[68px] md:text-[84px] leading-[0.92] text-[#171717] uppercase tracking-tight max-w-4xl">
-            STORIES IN{" "}
-            <span className="font-editorial lowercase italic font-normal text-[56px] sm:text-[76px] md:text-[96px]">
-              motion.
-            </span>
+          <h1 className="font-display font-normal not-italic text-[42px] sm:text-[56px] md:text-[72px] leading-[1.06] text-[#171717] tracking-[-0.015em] max-w-4xl">
+            Stories in Motion.
           </h1>
           <p className="font-body text-[16px] md:text-[18px] text-[#777777] max-w-2xl mt-6 leading-relaxed">
             Our filmmaking philosophy is rooted in cinematic narrative structure, authentic ambient soundscapes, and color science that evokes timeless emotion.
@@ -66,7 +63,7 @@ export default function FilmsPage() {
 
                 <div className="mt-4 flex items-start justify-between gap-4">
                   <div>
-                    <h3 className="font-display text-[22px] md:text-[24px] uppercase tracking-tight text-[#171717] group-hover:text-[#777777] transition-colors">
+                    <h3 className="font-display font-normal not-italic text-[22px] md:text-[24px] tracking-[-0.01em] text-[#171717] leading-[1.2] group-hover:text-[#777777] transition-colors">
                       {film.title}
                     </h3>
                     <p className="text-[13px] text-[#777777] font-body mt-0.5">
@@ -87,8 +84,8 @@ export default function FilmsPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="p-6 bg-white border border-[#D8D2CA] space-y-3">
               <Film className="w-7 h-7 text-[#171717] stroke-1" />
-              <h3 className="font-display text-[20px] uppercase text-[#171717]">
-                NARRATIVE EDITING
+              <h3 className="font-display font-normal not-italic text-[21px] text-[#171717] leading-[1.2]">
+                Narrative Editing
               </h3>
               <p className="text-[13px] text-[#777777] leading-relaxed">
                 Rather than generic music video montages, our films are carefully paced narratives built around vows, speeches, and authentic audio.
@@ -97,8 +94,8 @@ export default function FilmsPage() {
 
             <div className="p-6 bg-white border border-[#D8D2CA] space-y-3">
               <Music className="w-7 h-7 text-[#171717] stroke-1" />
-              <h3 className="font-display text-[20px] uppercase text-[#171717]">
-                BESPOKE SOUND DESIGN
+              <h3 className="font-display font-normal not-italic text-[21px] text-[#171717] leading-[1.2]">
+                Bespoke Sound Design
               </h3>
               <p className="text-[13px] text-[#777777] leading-relaxed">
                 Licensed music matched to your taste, coupled with professional multi-track audio capture of priests, vows, and familial laughter.
@@ -107,8 +104,8 @@ export default function FilmsPage() {
 
             <div className="p-6 bg-white border border-[#D8D2CA] space-y-3">
               <Sparkles className="w-7 h-7 text-[#171717] stroke-1" />
-              <h3 className="font-display text-[20px] uppercase text-[#171717]">
-                COLOR MASTERY
+              <h3 className="font-display font-normal not-italic text-[21px] text-[#171717] leading-[1.2]">
+                Color Mastery
               </h3>
               <p className="text-[13px] text-[#777777] leading-relaxed">
                 Individual shot color grading in DaVinci Resolve, balancing natural skin tones and rich Indian ceremonial palettes.

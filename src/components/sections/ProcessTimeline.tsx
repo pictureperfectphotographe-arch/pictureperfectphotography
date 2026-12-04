@@ -5,22 +5,22 @@ import React from "react";
 const steps = [
   {
     number: "01",
-    title: "CONNECT",
+    title: "Connect",
     description: "Tell us your story, your dreams and the moments you hold dear.",
   },
   {
     number: "02",
-    title: "CURATE",
+    title: "Curate",
     description: "Together, we envision a celebration that is beautifully yours.",
   },
   {
     number: "03",
-    title: "CREATE",
+    title: "Create",
     description: "We capture the laughter, the love and everything in between.",
   },
   {
     number: "04",
-    title: "CHERISH",
+    title: "Cherish",
     description: "Relive the moments that made your day unforgettable.",
   },
 ];
@@ -34,11 +34,8 @@ export default function ProcessTimeline() {
           <span className="block text-[10px] md:text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-1.5 md:mb-2">
             OUR PROCESS
           </span>
-          <h2 className="font-display text-[30px] md:text-[68px] leading-[0.92] text-[#171717] uppercase tracking-[-0.015em]">
-            FOUR STEPS TO{" "}
-            <span className="font-editorial text-[32px] md:text-[72px] lowercase font-normal italic tracking-normal text-[#171717]">
-              forever.
-            </span>
+          <h2 className="font-display font-normal not-italic text-[32px] sm:text-[44px] md:text-[56px] lg:text-[64px] leading-[1.1] text-[#171717] tracking-[-0.015em]">
+            Four Steps to Forever.
           </h2>
         </div>
 
@@ -84,7 +81,7 @@ export default function ProcessTimeline() {
                   </span>
                 </div>
 
-                <h3 className="font-display text-[19px] md:text-[26px] tracking-tight uppercase text-[#171717] mb-1.5 md:mb-2">
+                <h3 className="font-display font-normal not-italic text-[21px] md:text-[26px] tracking-[-0.01em] leading-[1.15] text-[#171717] mb-1.5 md:mb-2">
                   {step.title}
                 </h3>
                 <p className="text-[12.5px] md:text-[14px] text-[#777777] font-body leading-[1.5] md:leading-relaxed max-w-[260px]">

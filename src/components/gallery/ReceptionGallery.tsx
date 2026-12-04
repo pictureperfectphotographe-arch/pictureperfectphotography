@@ -65,11 +65,8 @@ export default function ReceptionGallery({ photos }: ReceptionGalleryProps) {
             <span className="text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase block mb-1">
               CURATED PHOTOGRAPHS • {String(photos.length).padStart(2, "0")} FRAMES
             </span>
-            <h2 className="font-display text-[36px] md:text-[48px] uppercase tracking-tight text-[#171717] leading-none">
-              RECEPTION{" "}
-              <span className="font-editorial lowercase italic font-normal text-[40px] md:text-[54px]">
-                gallery.
-              </span>
+            <h2 className="font-display font-normal not-italic text-[34px] md:text-[46px] tracking-[-0.015em] text-[#171717] leading-[1.1]">
+              Reception Gallery.
             </h2>
           </div>
 

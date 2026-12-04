@@ -102,7 +102,7 @@ export default function ClientGalleryView({ story }: ClientGalleryViewProps) {
             <span className="block text-[11px] font-semibold tracking-[0.24em] text-[#777777] uppercase mb-2">
               EXCLUSIVE COLLECTION · {clientConfig.totalPhotos} MASTER PHOTOGRAPHS
             </span>
-            <h1 className="font-display text-[44px] sm:text-[60px] md:text-[76px] leading-[0.92] text-[#171717] uppercase tracking-tight">
+            <h1 className="font-display font-normal not-italic text-[40px] sm:text-[54px] md:text-[68px] leading-[1.06] text-[#171717] tracking-[-0.015em]">
               {story.title}
             </h1>
             <p className="font-body text-[15px] text-[#777777] max-w-2xl mt-4 leading-relaxed">
@@ -234,8 +234,8 @@ export default function ClientGalleryView({ story }: ClientGalleryViewProps) {
               </span>
             </div>
 
-            <h3 className="font-display text-[26px] uppercase text-[#171717]">
-              DOWNLOAD MASTER REPOSITORY
+            <h3 className="font-display font-normal not-italic text-[26px] tracking-[-0.01em] text-[#171717] leading-[1.2]">
+              Download Master Repository
             </h3>
             <p className="font-body text-[14px] text-[#777777] mt-3 leading-relaxed">
               Your collection consists of {clientConfig.totalPhotos} original full-resolution RAW-graded images in 300 DPI print quality.

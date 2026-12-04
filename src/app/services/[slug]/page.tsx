@@ -94,7 +94,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <span className="text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase block">
                 {service.subtitle}
               </span>
-              <h1 className="font-display text-[52px] sm:text-[68px] md:text-[84px] leading-[0.92] text-[#171717] uppercase tracking-tight">
+              <h1 className="font-display font-normal not-italic text-[42px] sm:text-[56px] md:text-[72px] leading-[1.06] text-[#171717] tracking-[-0.015em]">
                 {service.title}
               </h1>
               <p className="font-body text-[16px] md:text-[18px] text-[#555555] leading-relaxed max-w-xl">
@@ -148,8 +148,8 @@ export default async function ServiceDetailPage({ params }: Props) {
             <span className="text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase block mb-2">
               DELIVERABLES & PROCESS
             </span>
-            <h2 className="font-display text-[36px] md:text-[46px] uppercase tracking-tight text-[#171717]">
-              WHAT IS INCLUDED
+            <h2 className="font-display font-normal not-italic text-[34px] md:text-[44px] tracking-[-0.015em] text-[#171717] leading-[1.12]">
+              What Is Included
             </h2>
           </div>
 
@@ -157,7 +157,7 @@ export default async function ServiceDetailPage({ params }: Props) {
             {service.features.map((feature, i) => (
               <div key={feature} className="bg-white p-6 border border-[#D8D2CA] space-y-2">
                 <span className="text-[12px] font-semibold text-[#999999]">0{i + 1}</span>
-                <h3 className="font-display text-[18px] uppercase tracking-tight text-[#171717]">
+                <h3 className="font-display font-normal not-italic text-[20px] tracking-[-0.01em] text-[#171717] leading-[1.25]">
                   {feature}
                 </h3>
                 <p className="text-[13px] text-[#777777] font-body leading-relaxed">
@@ -181,8 +181,8 @@ export default async function ServiceDetailPage({ params }: Props) {
                 <span className="text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase block mb-1">
                   FEATURED WORK
                 </span>
-                <h2 className="font-display text-[36px] md:text-[48px] uppercase tracking-tight text-[#171717]">
-                  RECENT {service.title}
+                <h2 className="font-display font-normal not-italic text-[34px] md:text-[46px] tracking-[-0.015em] text-[#171717] leading-[1.1]">
+                  Recent {service.title}
                 </h2>
               </div>
               <Link
@@ -208,7 +208,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                     <span className="text-[10px] uppercase tracking-widest text-neutral-300">
                       {p.location}
                     </span>
-                    <h3 className="font-display text-[18px] uppercase">{p.title}</h3>
+                    <h3 className="font-display font-normal not-italic text-[20px] leading-[1.2]">{p.title}</h3>
                   </div>
                 </div>
               ))}
@@ -221,8 +221,8 @@ export default async function ServiceDetailPage({ params }: Props) {
       <section className="py-16 bg-[#171717] text-white">
         <div className="max-w-[1480px] mx-auto px-6 md:px-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
-            <h2 className="font-display text-[32px] md:text-[40px] uppercase tracking-tight">
-              PLANNING YOUR {service.title}?
+            <h2 className="font-display font-normal not-italic text-[32px] md:text-[40px] tracking-[-0.015em] leading-[1.12]">
+              Planning Your {service.title}?
             </h2>
             <p className="text-[#A0A0A0] text-[14px] mt-1 font-body">
               Let&apos;s check date availability and prepare a customized coverage package for you.

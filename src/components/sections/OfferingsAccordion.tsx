@@ -22,11 +22,8 @@ export default function OfferingsAccordion() {
             <span className="block text-[11px] font-semibold tracking-[0.22em] text-[#777777] uppercase mb-2">
               OUR OFFERINGS
             </span>
-            <h2 className="font-display text-[42px] sm:text-[54px] md:text-[68px] leading-[0.92] text-[#171717] uppercase tracking-[-0.015em] mb-10">
-              YOUR DAY,{" "}
-              <span className="font-editorial text-[44px] sm:text-[56px] md:text-[72px] lowercase font-normal italic tracking-normal text-[#171717]">
-                your way.
-              </span>
+            <h2 className="font-display font-normal not-italic text-[38px] sm:text-[48px] md:text-[56px] lg:text-[64px] leading-[1.08] text-[#171717] tracking-[-0.015em] mb-10">
+              Your Day, Your Way.
             </h2>
 
             {/* Accordion List */}
@@ -44,7 +41,7 @@ export default function OfferingsAccordion() {
                         <span className="text-[12px] md:text-[13px] font-medium tracking-widest text-[#777777] font-body">
                           {item.number}
                         </span>
-                        <h3 className="font-display text-[22px] sm:text-[26px] md:text-[30px] uppercase text-[#171717] tracking-tight group-hover:text-[#777777] transition-colors">
+                        <h3 className="font-display font-normal not-italic text-[21px] sm:text-[25px] md:text-[28px] text-[#171717] tracking-[-0.01em] leading-[1.2] group-hover:text-[#777777] transition-colors">
                           {item.title}
                         </h3>
                       </div>
@@ -90,8 +87,8 @@ export default function OfferingsAccordion() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent flex flex-col justify-end p-6 md:p-8 text-white select-none">
                 <span className="block w-6 h-[1.5px] bg-white mb-3" />
-                <p className="font-display text-[20px] md:text-[24px] uppercase tracking-tight text-white leading-tight max-w-xs">
-                  A COMPLETE VISUAL STORY FOR EVERY CELEBRATION.
+                <p className="font-display font-normal not-italic text-[21px] md:text-[24px] tracking-[-0.01em] text-white leading-[1.22] max-w-xs">
+                  A Complete Visual Story for Every Celebration.
                 </p>
               </div>
             </div>

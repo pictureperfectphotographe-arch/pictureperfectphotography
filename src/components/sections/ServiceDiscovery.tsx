@@ -69,7 +69,7 @@ function ServiceCard({ service, className, sizes, eager = false }: ServiceCardPr
         <span className="text-[10px] md:text-[11px] font-medium tracking-[0.2em] text-white/70 uppercase mb-1">
           {service.number}
         </span>
-        <h3 className="font-display text-[20px] sm:text-[22px] md:text-[24px] lg:text-[26px] leading-[0.95] tracking-tight uppercase text-white mb-3 whitespace-pre-line">
+        <h3 className="font-display font-normal not-italic text-[20px] sm:text-[22px] md:text-[24px] lg:text-[26px] leading-[1.12] tracking-[-0.01em] text-white mb-3 whitespace-pre-line">
           {service.titleDisplay || service.title}
         </h3>
         <div className="flex items-center text-white/80 group-hover:text-white transition-colors">

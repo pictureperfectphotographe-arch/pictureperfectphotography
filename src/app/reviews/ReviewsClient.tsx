@@ -41,11 +41,8 @@ export default function ReviewsClient({ reviews, stats }: ReviewsClientProps) {
             </div>
           </div>
 
-          <h1 className="font-display text-[52px] sm:text-[68px] md:text-[84px] leading-[0.92] text-[#171717] uppercase tracking-tight max-w-4xl">
-            TRUST EARNED THROUGH{" "}
-            <span className="font-editorial lowercase italic font-normal text-[56px] sm:text-[76px] md:text-[96px]">
-              memories.
-            </span>
+          <h1 className="font-display font-normal not-italic text-[42px] sm:text-[56px] md:text-[72px] leading-[1.06] text-[#171717] tracking-[-0.015em] max-w-4xl">
+            Trust Earned Through Memories.
           </h1>
 
           <p className="font-body text-[16px] md:text-[18px] text-[#777777] max-w-2xl mt-6 leading-relaxed">
@@ -87,8 +84,8 @@ export default function ReviewsClient({ reviews, stats }: ReviewsClientProps) {
           {/* Submission CTA */}
           <div className="mt-20 p-8 md:p-12 bg-white border border-[#D8D2CA] text-center max-w-2xl mx-auto space-y-4">
             <MessageSquare className="w-8 h-8 mx-auto text-[#171717] stroke-1" />
-            <h3 className="font-display text-[24px] sm:text-[28px] uppercase tracking-tight text-[#171717]">
-              HAVE WE PHOTOGRAPHED YOUR EVENT?
+            <h3 className="font-display font-normal not-italic text-[24px] sm:text-[28px] tracking-[-0.01em] text-[#171717] leading-[1.2]">
+              Have We Photographed Your Event?
             </h3>
             <p className="text-[14px] text-[#777777] font-body max-w-lg mx-auto leading-relaxed">
               Your feedback means the world to our team. We invite you to share your genuine experience on our official Google Business profile.

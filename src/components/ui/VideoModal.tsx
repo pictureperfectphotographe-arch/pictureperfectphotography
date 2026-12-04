@@ -58,7 +58,7 @@ export default function VideoModal({ film, onClose }: VideoModalProps) {
 
         <div className="w-full mt-4 flex flex-col sm:flex-row sm:items-center justify-between text-white border-t border-neutral-800 pt-3 gap-3">
           <div>
-            <h3 className="font-display text-[18px] md:text-[22px] uppercase tracking-tight text-white">
+            <h3 className="font-display font-normal not-italic text-[20px] md:text-[24px] tracking-[-0.01em] text-white leading-[1.2]">
               {film.title}
             </h3>
             <p className="text-[12px] text-neutral-400 font-body">

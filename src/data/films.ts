@@ -14,7 +14,7 @@ export const filmsData: FilmItem[] = [
   {
     id: "film-manoj-bhavana",
     title: "Manoj & Bhavana",
-    category: "CINEMATIC WEDDING FILM",
+    category: "Cinematic Wedding Film",
     duration: "4:01",
     thumbnail: "/images/films/film_manoj_bhavana.jpg",
     youtubeId: "_FjIW7-8Oqo",
@@ -22,7 +22,7 @@ export const filmsData: FilmItem[] = [
   },
   {
     id: "film-sahithi-lalith",
-    title: "Sahithi & Lalith's wedding",
+    title: "Sahithi & Lalith's Wedding",
     category: "Cinematic Wedding Film",
     duration: "5:36",
     thumbnail: "/images/films/film_sahithi_lalith.jpg",
@@ -31,7 +31,7 @@ export const filmsData: FilmItem[] = [
   },
   {
     id: "film-spoorthy-sudeer",
-    title: "Engagement video of spoorthy & sudeer",
+    title: "Engagement Video of Spoorthy & Sudeer",
     category: "Engagement Film",
     duration: "3:47",
     thumbnail: "/images/films/film_spoorthy_sudeer.jpg",
@@ -40,7 +40,7 @@ export const filmsData: FilmItem[] = [
   },
   {
     id: "film-nithin-hasini",
-    title: "Nithin & Hasini's Pre Wedding",
+    title: "Nithin & Hasini's Pre-Wedding",
     category: "Pre-Wedding Film",
     duration: "1:28",
     thumbnail: "/images/films/film_nithin_hasini.jpg",

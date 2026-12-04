@@ -127,11 +127,8 @@ export default function FeaturedGallery() {
       <div className="w-full max-w-[1600px] mx-auto px-5 md:px-8 xl:px-10">
         {/* Section Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 md:mb-10">
-          <h2 className="font-display text-[42px] sm:text-[54px] md:text-[68px] leading-[0.92] text-[#171717] uppercase tracking-[-0.015em]">
-            THE GOOD{" "}
-            <span className="font-editorial text-[44px] sm:text-[56px] md:text-[72px] lowercase font-normal italic tracking-normal text-[#171717]">
-              stuff.
-            </span>
+          <h2 className="font-display font-normal not-italic text-[38px] sm:text-[48px] md:text-[56px] lg:text-[64px] leading-[1.08] text-[#171717] tracking-[-0.015em]">
+            The Good Stuff.
           </h2>
 
           <div>
@@ -209,12 +206,12 @@ export default function FeaturedGallery() {
             {/* Editorial Statement */}
             <div className="pt-5 md:pt-6 pb-1 md:pb-2 border-t border-[#D8D2CA] flex flex-col justify-start">
               <span className="block w-6 h-[1.5px] bg-[#171717] mb-4" />
-              <h3 className="font-display text-[22px] md:text-[24px] lg:text-[28px] uppercase tracking-tight text-[#171717] leading-[1.05]">
-                A COLLECTION
+              <h3 className="font-display font-normal not-italic text-[22px] md:text-[24px] lg:text-[27px] tracking-[-0.01em] text-[#171717] leading-[1.18]">
+                A Collection
                 <br />
-                OF MOMENTS
+                of Moments
                 <br />
-                THAT MATTER.
+                That Matter.
               </h3>
               <p className="font-body text-[13px] text-[#777777] mt-3 leading-relaxed">
                 Every celebration documented with natural light, honest emotions, and intentional editorial composition.
