@@ -9,10 +9,7 @@ import { galleryStories, GalleryCategory } from "@/data/galleries";
 const categories: ("ALL" | GalleryCategory)[] = [
   "ALL",
   "WEDDINGS",
-  "PRE-WEDDINGS",
-  "MATERNITY",
-  "BABY",
-  "EVENTS",
+  "HALDI",
 ];
 
 export default function PortfolioPage() {
