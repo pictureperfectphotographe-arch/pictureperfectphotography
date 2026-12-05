@@ -109,7 +109,7 @@ try {
                   Thank You, {formData.name}!
                 </h3>
                 <p className="text-[15px] text-[#B5B5B5] max-w-md mx-auto mb-6">
-                  Your enquiry has been received. Our lead coordinator in Manikonda, Hyderabad will review your event details and respond within 24 hours.
+                  Your enquiry has been received. Our lead coordinator will review your event details and respond within 24 hours.
                 </p>
                 <a
                   href={`https://wa.me/918919265544?text=${encodeURIComponent(
