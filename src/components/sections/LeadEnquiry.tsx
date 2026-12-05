@@ -31,12 +31,33 @@ export default function LeadEnquiry() {
       return;
     }
 
-    setStatus("submitting");
+  setStatus("submitting");
+setErrorMessage("");
 
-    // Simulate lead submission and save to local state
-    setTimeout(() => {
-      setStatus("success");
-    }, 800);
+try {
+  const response = await fetch("/api/enquiry", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(formData),
+  });
+
+  const result = await response.json();
+
+  if (!response.ok || !result.success) {
+    throw new Error(
+      result.error || "We couldn't send your enquiry. Please try again."
+    );
+  }
+
+  setStatus("success");
+} catch (error) {
+  setStatus("error");
+  setErrorMessage(
+    error instanceof Error
+      ? error.message
+      : "Something went wrong. Please try again."
+  );
+}
   };
 
   return (
